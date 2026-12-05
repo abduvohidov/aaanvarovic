@@ -139,8 +139,8 @@ export const Hero: FC<HeroProps> = ({ content, labels }) => {
                 transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
                 className="glass rounded-2xl border px-4 py-3 shadow-xl"
               >
-                <p className="font-mono text-[10px] tracking-widest text-muted-foreground uppercase">Humo · Uzcard · UnionPay</p>
-                <p className="text-sm font-semibold">→ PROD ✓</p>
+                <p className="font-mono text-[10px] tracking-widest text-muted-foreground uppercase">IT Park · Roadmap</p>
+                <p className="text-sm font-semibold">Dev → PM ✓</p>
               </motion.div>
             </motion.div>
 
@@ -155,7 +155,7 @@ export const Hero: FC<HeroProps> = ({ content, labels }) => {
                 transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
                 className="glass rounded-2xl border px-4 py-3 shadow-xl"
               >
-                <p className="font-mono text-[10px] tracking-widest text-muted-foreground uppercase">Jira · Confluence</p>
+                <p className="font-mono text-[10px] tracking-widest text-muted-foreground uppercase">Bitrix24 · Figma</p>
                 <p className="text-sm font-semibold">BRD · UML · BPMN</p>
               </motion.div>
             </motion.div>

@@ -15,9 +15,12 @@ interface ProjectsProps {
   labels: { eyebrow: string; title: string; subtitle: string; open: string; featured: string };
 }
 
-/** Bento layout on a 6-column grid: featured 4×2, two 2×1, then 3×1 pairs. */
+/** Bento layout on a 6-column grid: featured 4×2, two 2×1, a row of three 2×1, then 3×1 pairs. */
 const SPANS = [
   "lg:col-span-4 lg:row-span-2",
+  "lg:col-span-2",
+  "lg:col-span-2",
+  "lg:col-span-2",
   "lg:col-span-2",
   "lg:col-span-2",
   "lg:col-span-3",

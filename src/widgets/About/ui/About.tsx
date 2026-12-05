@@ -1,18 +1,16 @@
 import type { Content } from "@/shared/content";
 import {
   CountUp,
-  Reveal,
   SectionHeading,
   SpotlightCard,
   Stagger,
   StaggerItem,
 } from "@/shared/ui/motion";
 import { FC } from "react";
-import { ProcessLine } from "./ProcessLine";
 
 interface AboutProps {
-  content: Pick<Content, "about" | "stats" | "facts" | "process">;
-  labels: { eyebrow: string; title: string; processTitle: string };
+  content: Pick<Content, "about" | "stats" | "facts">;
+  labels: { eyebrow: string; title: string };
 }
 
 export const About: FC<AboutProps> = ({ content, labels }) => (
@@ -58,11 +56,6 @@ export const About: FC<AboutProps> = ({ content, labels }) => (
           ))}
         </Stagger>
       </div>
-
-      <Reveal className="mt-24 mb-10">
-        <h3 className="text-xl font-semibold tracking-tight md:text-2xl">{labels.processTitle}</h3>
-      </Reveal>
-      <ProcessLine steps={content.process} />
     </div>
   </section>
 );

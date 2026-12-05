@@ -1,6 +1,7 @@
 import { getContent } from "@/shared/content";
 import { About } from "@/widgets/About";
 import { Contact } from "@/widgets/Contact";
+import { Education } from "@/widgets/Education";
 import { Experience } from "@/widgets/Experience";
 import { Hero } from "@/widgets/Hero";
 import { Projects } from "@/widgets/Projects";
@@ -10,12 +11,13 @@ import { getLocale, getTranslations } from "next-intl/server";
 export default async function Home() {
   const locale = await getLocale();
   const content = getContent(locale);
-  const [tHero, tAbout, tExp, tProjects, tSkills, tContact] = await Promise.all([
+  const [tHero, tAbout, tExp, tProjects, tSkills, tEdu, tContact] = await Promise.all([
     getTranslations("hero"),
     getTranslations("about"),
     getTranslations("experience"),
     getTranslations("projects"),
     getTranslations("skills"),
+    getTranslations("education"),
     getTranslations("contact"),
   ]);
 
@@ -32,7 +34,7 @@ export default async function Home() {
       />
       <About
         content={content}
-        labels={{ eyebrow: tAbout("eyebrow"), title: tAbout("title"), processTitle: tAbout("processTitle") }}
+        labels={{ eyebrow: tAbout("eyebrow"), title: tAbout("title") }}
       />
       <Experience
         jobs={content.jobs}
@@ -46,6 +48,8 @@ export default async function Home() {
           showLess: tExp("showLess"),
           projects: tExp("projects"),
           tools: tExp("tools"),
+          promotion: tExp("promotion"),
+          careerGrowth: tExp("careerGrowth"),
         }}
       />
       <Projects
@@ -65,9 +69,20 @@ export default async function Home() {
           title: tSkills("title"),
           ai: tSkills("ai"),
           languages: tSkills("languages"),
-          education: tSkills("education"),
-          certificates: tSkills("certificates"),
-          baseEducation: tSkills("baseEducation"),
+        }}
+      />
+      <Education
+        content={content}
+        labels={{
+          eyebrow: tEdu("eyebrow"),
+          title: tEdu("title"),
+          courses: tEdu("courses"),
+          certificates: tEdu("certificates"),
+          baseEducation: tEdu("baseEducation"),
+          open: tEdu("open"),
+          noFile: tEdu("noFile"),
+          openFile: tEdu("openFile"),
+          holder: tEdu("holder"),
         }}
       />
       <Contact
