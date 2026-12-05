@@ -1,13 +1,14 @@
 {
   "meta": {
     "title": "Абдуллох Абдувохидов — Project Manager",
-    "description": "Project Manager в банковском финтехе. Более 3 лет в IT: MomentCard, History Transactions, PlusCard, SyncApp и другие проекты — от требований до PROD."
+    "description": "Project Manager цифровых платформ IT Park: путь от frontend-разработчика до менеджера проектов. Roadmap, кабинет резидента, Raqamli, сайты экосистемы, SyncApp."
   },
   "nav": {
     "about": "Обо мне",
     "experience": "Опыт",
     "projects": "Кейсы",
     "skills": "Навыки",
+    "education": "Обучение",
     "contact": "Контакты",
     "menu": "Меню",
     "close": "Закрыть",
@@ -22,8 +23,7 @@
   },
   "about": {
     "eyebrow": "Обо мне",
-    "title": "Связываю бизнес, команду и технологии",
-    "processTitle": "Как я веду проект"
+    "title": "Связываю бизнес, команду и технологии"
   },
   "experience": {
     "eyebrow": "Опыт работы",
@@ -33,7 +33,9 @@
     "showMore": "Подробнее",
     "showLess": "Свернуть",
     "projects": "Проекты",
-    "tools": "Инструменты"
+    "tools": "Инструменты",
+    "promotion": "Повышение",
+    "careerGrowth": "Карьерный рост"
   },
   "projects": {
     "eyebrow": "Кейсы",
@@ -59,10 +61,18 @@
     "eyebrow": "Навыки",
     "title": "Инструменты и компетенции",
     "ai": "Использую ИИ в работе",
-    "languages": "Языки",
-    "education": "Обучение",
+    "languages": "Языки"
+  },
+  "education": {
+    "eyebrow": "Обучение",
+    "title": "Сертификаты и образование",
+    "courses": "Курсы",
     "certificates": "Сертификаты",
-    "baseEducation": "Образование"
+    "baseEducation": "Образование",
+    "open": "Открыть",
+    "noFile": "Скан сертификата пока не загружен — пришлю по запросу.",
+    "openFile": "Открыть файл",
+    "holder": "Выдан"
   },
   "contact": {
     "eyebrow": "Контакты",

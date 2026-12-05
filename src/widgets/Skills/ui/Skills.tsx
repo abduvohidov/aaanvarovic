@@ -3,20 +3,17 @@
 import type { Content } from "@/shared/content";
 import { Chip } from "@/shared/ui/Chip";
 import { EASE_OUT, Marquee, SectionHeading, SpotlightCard, Stagger, StaggerItem } from "@/shared/ui/motion";
-import { Award, Bot, BriefcaseBusiness, FileSearch, GraduationCap, Languages, Code2, Wrench } from "lucide-react";
+import { Bot, BriefcaseBusiness, FileSearch, Languages, Code2, Wrench } from "lucide-react";
 import { motion } from "motion/react";
 import { FC } from "react";
 
 interface SkillsProps {
-  content: Pick<Content, "skills" | "aiTools" | "languages" | "courses" | "certificates" | "education">;
+  content: Pick<Content, "skills" | "aiTools" | "languages">;
   labels: {
     eyebrow: string;
     title: string;
     ai: string;
     languages: string;
-    education: string;
-    certificates: string;
-    baseEducation: string;
   };
 }
 
@@ -90,7 +87,7 @@ export const Skills: FC<SkillsProps> = ({ content, labels }) => {
           })}
         </Stagger>
 
-        <Stagger className="mt-4 grid gap-4 lg:grid-cols-3" stagger={0.1}>
+        <Stagger className="mt-4 grid gap-4 md:grid-cols-2" stagger={0.1}>
           <StaggerItem className="h-full">
             <SpotlightCard className="h-full p-6 md:p-7">
               <CardTitle icon={Languages} title={labels.languages} />
@@ -110,42 +107,6 @@ export const Skills: FC<SkillsProps> = ({ content, labels }) => {
                         transition={{ duration: 1.2, ease: EASE_OUT, delay: 0.2 + i * 0.12 }}
                       />
                     </div>
-                  </li>
-                ))}
-              </ul>
-            </SpotlightCard>
-          </StaggerItem>
-
-          <StaggerItem className="h-full">
-            <SpotlightCard className="h-full p-6 md:p-7">
-              <CardTitle icon={GraduationCap} title={labels.education} />
-              <ul className="space-y-4">
-                {content.courses.map((c) => (
-                  <li key={c.title} className="flex gap-4">
-                    <span className="font-mono text-xs text-brand">{c.year}</span>
-                    <div>
-                      <p className="font-medium">{c.org}</p>
-                      <p className="text-sm text-muted-foreground">{c.title}</p>
-                    </div>
-                  </li>
-                ))}
-                <li className="flex gap-4 border-t pt-4">
-                  <span className="font-mono text-xs text-muted-foreground">—</span>
-                  <div>
-                    <p className="text-sm text-muted-foreground">{labels.baseEducation}</p>
-                    <p className="font-medium">{content.education}</p>
-                  </div>
-                </li>
-              </ul>
-              <div className="mt-6 flex items-center gap-2 font-mono text-[10px] tracking-[0.2em] text-muted-foreground uppercase">
-                <Award className="size-3.5" />
-                {labels.certificates}
-              </div>
-              <ul className="mt-3 space-y-2">
-                {content.certificates.map((c) => (
-                  <li key={c.title + c.year} className="flex items-baseline justify-between gap-3 text-sm">
-                    <span>{c.title}</span>
-                    <span className="font-mono text-xs text-muted-foreground">{c.year}</span>
                   </li>
                 ))}
               </ul>

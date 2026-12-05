@@ -40,7 +40,7 @@ export const Contact: FC<ContactProps> = ({ labels }) => {
 
       <div className="mx-auto max-w-6xl px-5 text-center md:px-8">
         <Reveal className="mb-6 flex items-center justify-center gap-3 font-mono text-xs tracking-[0.2em] text-muted-foreground uppercase">
-          <span className="text-brand">05</span>
+          <span className="text-brand">06</span>
           <span className="h-px w-10 bg-gradient-to-r from-brand to-transparent" />
           <span>{labels.eyebrow}</span>
         </Reveal>

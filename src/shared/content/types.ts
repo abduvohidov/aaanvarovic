@@ -14,11 +14,6 @@ export interface Stat {
   label: string;
 }
 
-export interface ProcessStep {
-  title: string;
-  text: string;
-}
-
 export interface Project {
   slug: string;
   name: string;
@@ -38,8 +33,22 @@ export interface Project {
   featured?: boolean;
 }
 
+/** One position held inside a company — used to show career growth. */
+export interface JobRole {
+  role: string;
+  period: string;
+  duration?: string;
+  current?: boolean;
+  summary: string;
+  responsibilities: string[];
+  tools: string[];
+  projects: string[];
+}
+
 export interface Job {
   id: string;
+  /** Positions inside the company, newest first. When set, the card renders a career ladder. */
+  roles?: JobRole[];
   company: string;
   url?: string;
   location?: string;
@@ -64,6 +73,8 @@ export interface Course {
   year: string;
   title: string;
   org: string;
+  /** Scan of the certificate in /public (image or PDF), e.g. "/certificates/git.pdf". */
+  file?: string;
 }
 
 export interface Language {
@@ -83,7 +94,6 @@ export interface Content {
   heroLead: string;
   stats: Stat[];
   about: string[];
-  process: ProcessStep[];
   facts: { label: string; value: string }[];
   jobs: Job[];
   projects: Project[];

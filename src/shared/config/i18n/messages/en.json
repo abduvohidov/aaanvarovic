@@ -1,13 +1,14 @@
 {
   "meta": {
     "title": "Abdulloh Abduvohidov — Project Manager",
-    "description": "Project Manager in banking fintech. 3+ years in IT: MomentCard, History Transactions, PlusCard, SyncApp and more — from requirements to production."
+    "description": "Project Manager for IT Park's digital platforms: from frontend developer to project manager. Roadmap, resident cabinet, Raqamli, ecosystem websites, SyncApp."
   },
   "nav": {
     "about": "About",
     "experience": "Experience",
     "projects": "Cases",
     "skills": "Skills",
+    "education": "Education",
     "contact": "Contact",
     "menu": "Menu",
     "close": "Close",
@@ -22,8 +23,7 @@
   },
   "about": {
     "eyebrow": "About",
-    "title": "I connect business, team and technology",
-    "processTitle": "How I run a project"
+    "title": "I connect business, team and technology"
   },
   "experience": {
     "eyebrow": "Experience",
@@ -33,7 +33,9 @@
     "showMore": "More",
     "showLess": "Less",
     "projects": "Projects",
-    "tools": "Tools"
+    "tools": "Tools",
+    "promotion": "Promotion",
+    "careerGrowth": "Career growth"
   },
   "projects": {
     "eyebrow": "Cases",
@@ -59,10 +61,18 @@
     "eyebrow": "Skills",
     "title": "Tools & competencies",
     "ai": "AI in my workflow",
-    "languages": "Languages",
-    "education": "Training",
+    "languages": "Languages"
+  },
+  "education": {
+    "eyebrow": "Education",
+    "title": "Certificates & education",
+    "courses": "Courses",
     "certificates": "Certificates",
-    "baseEducation": "Education"
+    "baseEducation": "Education",
+    "open": "Open",
+    "noFile": "The certificate scan isn't uploaded yet — available on request.",
+    "openFile": "Open file",
+    "holder": "Issued to"
   },
   "contact": {
     "eyebrow": "Contact",
